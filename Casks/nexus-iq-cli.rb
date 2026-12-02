@@ -8,9 +8,9 @@ cask "nexus-iq-cli" do
   arch arm: "aarch64", intel: "x86_64"
   pkg_name = on_arch_conditional arm: "aarch_64", intel: "x86_64"
 
-  version "2.16.2-02"
-  sha256 arm:   "aea6d5f37428bcb510a1ec2048d34452a22a953117c755789f3b268050ebf5a1",
-         intel: "d975f1a954cf86d0659a7228c7cb8a9fab79c817e3f3ee79f583b6c12aef27cd"
+  version "2.17.0-01"
+  sha256 arm:   "cad1c59d7592d4c7037680a9000809ce1898d671bae15e7766a46c7364f1c719",
+         intel: "2fa9c9ab70039975671045c4236748dc64baa6fdb0dec9f94c3e95a3195c6eff"
 
   url "https://download.sonatype.com/clm/scanner/nexus-iq-cli-#{version}-osx-#{pkg_name}.pkg"
 
